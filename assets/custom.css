@@ -1,0 +1,64 @@
+/*
+ * Enter any custom CSS here.
+ * This file will not be overwritten by theme updates.
+*/
+
+[data-dsr] {
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+html {
+  scroll-behavior: auto !important;
+}
+
+body * {
+  animation: none !important;
+  transition: none !important;
+}
+
+#snow,
+#particles-js,
+#globalCanvas,
+canvas[id="globalCanvas"] {
+  display: none !important;
+}
+
+.absolute.inset-0.z-20,
+.snowflake,
+.typing-words::after,
+.typing-words::before {
+  display: none !important;
+}
+
+@media (max-width: 991.98px) {
+  .hb-navbar[data-component-id="navbar"] .nav-mobile-utility {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    min-width: 72px;
+    min-height: 42px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #171319;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  .hb-navbar[data-component-id="navbar"] .nav-mobile-login {
+    font-size: 14px;
+  }
+
+  .hb-navbar[data-component-id="navbar"] .nav-mobile-currency {
+    min-width: 84px;
+  }
+
+  .hb-navbar[data-component-id="navbar"] .nav-mobile-currency .choices,
+  .hb-navbar[data-component-id="navbar"] .nav-mobile-currency .choices__inner {
+    margin-bottom: 0 !important;
+    min-height: 40px !important;
+  }
+}
