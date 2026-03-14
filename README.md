@@ -69,7 +69,7 @@ Because Nunjucks variables like `{{ shop.name }}` rely on the backend platform:
 
 Once uploaded to your storefront, you can dynamically change the store's look and feel from your platform's Customization Toolbar. Modifiable parameters driven by the `schema.json` include:
 
-- `theme_color` (Accent & Highlight colors)
+- `theme_color` dynamic
 - `primary_background_color` & `secondary_background_color`
 - `primary_border_color`
 - Snow Effect Toggle & Snowflake Colors
